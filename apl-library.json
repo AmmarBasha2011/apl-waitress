@@ -1,0 +1,20 @@
+{
+  "name": "waitress",
+  "package": "waitress",
+  "version": "1.0.0",
+  "title": "مكتبة waitress — خادم WSGI خفيف للغة APL",
+  "description": "خادم WSGI خفيف. كلمات عربية للغة APL تلف حزمة waitress.",
+  "entry": "waitress_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "waitress"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "waitress"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-waitress"
+}
